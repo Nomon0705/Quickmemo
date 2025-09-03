@@ -1,170 +1,81 @@
 <div align="center">
- <img width="60" src="./public/icons/quikmemo-mark-logo.svg" alt="quikmemo logo">
- <h1>Quikmemo</h1>
- <p>The ultimate note-taking application</p>
+  <img width="60" src="./public/icons/quikmemo-mark-logo.svg" alt="Quikmemo logo">
+  <h1>Quikmemo</h1>
+  <p>The ultimate note-taking application</p>
 </div>
 
-## Overview
+---
 
-Quikmemo is an easy-to-use note-taking app that helps you capture your thoughts, jot down ideas, and organize tasks. It's perfect for writers, students, professionals, and anyone who wants to stay organized.
+## 🌟 Overview
 
-**Live URL:** <https://quikmemo.vercel.app/>
+**Quikmemo** is a powerful and user-friendly note-taking app designed to help you capture ideas, manage tasks, and stay organized. Ideal for students, writers, professionals, and anyone who needs a streamlined way to take notes.
 
-## 🏗️ Technologies Used
+🔗 **Live Demo:** [https://quikmemo.vercel.app/](https://quikmemo.vercel.app/)
 
-- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+---
+
+## 🧰 Tech Stack
+
+- **Framework:** [Next.js (App Router)](https://nextjs.org/)
 - **Language:** [TypeScript](https://www.typescriptlang.org/)
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/)
 - **Authentication:** [Auth.js (NextAuth)](https://authjs.dev/)
-  - [bcrypt.js](https://github.com/dcodeIO/bcrypt.js) for password hashing
-  - [Zod](https://zod.dev/) for schema validation
-  - [React Hook Form](https://react-hook-form.com/) for form state management
-- **Database & ORM:** [MongoDB](https://mongodb.com/) 
-  - [Prisma](https://prisma.io/) Type-safe ORM for database management
-- **Animation:** [Motion (Framer Motion)](https://motion.dev/)
+  - [bcrypt.js](https://github.com/dcodeIO/bcrypt.js) – Password hashing
+  - [Zod](https://zod.dev/) – Schema validation
+  - [React Hook Form](https://react-hook-form.com/) – Form management
+- **Database:** [MongoDB](https://mongodb.com/)
+  - [Prisma](https://prisma.io/) – Type-safe ORM
+- **Editor:** [Tiptap](https://tiptap.dev/) – Rich text editing
+- **Email Service:**
+  - [Resend](https://resend.com/) – Email notifications & password resets
+  - [React Email](https://react.email/) – Email template creation
+- **Animations:** [Framer Motion](https://motion.dev/)
+- **PWA:** [next-pwa](https://github.com/shadowwalker/next-pwa)
 - **Analytics:** [Umami Analytics](https://umami.is/)
-- **Deployment:** [Vercel](https://vercel.com/)
-- **Email Service:** 
-  - [Resend](https://resend.com/) for sending notifications and password resets
-  - [React Email](https://react.email/) for creating email templates
-- **Progressive Web App:** [next-pwa](https://github.com/shadowwalker/next-pwa)
-- **Text Editor:** [Tiptap](https://tiptap.dev/)
 - **Testing:**
-  - [Vitest](https://vitest.dev/) unit test framework
-  - [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) for integration and React DOM testing 
+  - [Vitest](https://vitest.dev/)
+  - [React Testing Library](https://testing-library.com/)
 - **Icons:** [Lucide Icons](https://lucide.dev/)
+- **Deployment:** [Vercel](https://vercel.com/)
 
+---
 
 ## ✨ Features
 
-### User Authentication & Management  
-- [x] User Authentication and Session Management  
-- [x] Forgot Password and Password Reset 
-- [x] Verify Sign Up via Email
-- [x] Save Users in Database
-- [ ] Edit User Profile    
+### ✅ Authentication
+- [x] Sign up, Login & Logout
+- [x] Email verification
+- [x] Password reset
+- [x] OAuth via Google, GitHub, Twitter
+- [x] Secure token/session handling
+- [ ] Edit user profile (Coming soon)
 
-### Note Management  
-- [x] Create Notes  
-- [x] Edit Notes  
-- [x] Delete Notes  
-- [x] Archive Notes  
-- [x] Favorite Notes   
-- [x] Restore Archived, Favorite, and Deleted Notes
-- [x] Save All Notes in Database
+### ✅ Note Management
+- [x] Create, edit, and delete notes
+- [x] Archive, favorite, and restore notes
+- [x] Store notes securely in database
 
-### User Experience  
-- [x] Search Notes by Title, Tag, and Content  
-- [x] Toggle Theme from the dashboard  
-- [x] Rich Text Editor    
-- [x] Progressive Web App  
-- [x] Website Analytics 
-- [ ] Web Animation
-- [ ] Offline Access
-- [ ] Rich Media Support
+### ✅ User Experience
+- [x] Full-text search (title, content, tags)
+- [x] Dark/light theme toggle
+- [x] Rich text editor with Tiptap
+- [x] PWA support for mobile usage
+- [x] Analytics with Umami
+- [ ] Web animations (Coming soon)
+- [ ] Offline access (Coming soon)
+- [ ] Media embeds (Coming soon)
 
-> [!IMPORTANT]
->
-> - [x] indicates features that are fully implemented.
-> - [ ] indicates features that are planned for future development.
-
-## 🚀 Quick Start
-
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/frankiefab100/quikmemo.git
-   cd quikmemo
-   ```
-
-2. **Install dependencies:**
-
-   ```bash
-   npm install
-   ```
-
-3. **Configure environment variables:**
-Create a `.env.local` file in the project root and fill in your credentials:
-
-   ```env
-   BASE_URL=http://localhost:3000       # Base URL of the application (change for production)
-   DATABASE_URL=                        # Connection string for your database (e.g. MongoDB URI)
-
-   AUTH_SECRET=                         # Secret key used to encrypt authentication tokens
-   AUTH_GOOGLE_ID=                      # Google OAuth Client ID for social login
-   AUTH_GOOGLE_SECRET=                  # Google OAuth Client Secret
-   AUTH_GITHUB_ID=                      # GitHub OAuth Client ID for social login
-   AUTH_GITHUB_SECRET=                  # GitHub OAuth Client Secret
-   AUTH_TWITTER_ID=                     # Twitter OAuth Client ID for social login
-   AUTH_TWITTER_SECRET=                 # Twitter OAuth Client Secret
-
-   RESEND_API_KEY=                      # API key for Resend email service
-   UMAMI_WEBSITE_ID=                    # Website ID for Umami analytics tracking
-   ```
-
-4. **Run database migrations (if using Prisma):**
-
-   ```bash
-   npx prisma migrate dev
-   ```
-
-5. **Start the development server:**
-
-   ```bash
-   npm run dev
-   ```
-
-6. Open [http://localhost:3000](http://localhost:3000) in your browser to see the app.
-
-## 📁 Project Structure
-
-```
-quikmemo/
-├── __tests__/            # Unit and integration tests
-├── action/               # Authentication action
-├── app/                  # Next.js App Router
-│   ├── (auth)/           # Authentication pages
-│   ├── (dashboard)/      # Main dashboard UI
-│   ├── api/              # API routes (notes, auth)
-│   └── fonts/            # Custom fonts
-├── assets/               # Project assets (images, video)
-├── components/           # Reusable React components
-├── constants/            # Constants
-├── context/              # Context APIs
-├── emails/               # Email templates
-├── hooks/                # Custom hooks
-├── lib/                  # Library functions
-├── prisma/               # Prisma schema and migrations
-├── public/               # Static assets (icons, images)
-├── style/                # Tailwind CSS styles
-├── types/                # Type definitions
-├── utils/                # Utility functions
-├── .env.local            # Environment variables
-├── next.config.ts        # Next.js configurations
-├── package.json          # Dependencies and scripts
-├── postcss.config.mjs    # Postcss configurations
-├── README.md             # Project documentation
-├── service-worker.js     # PWA Service worker
-├── tailwind.config.ts    # Tailwind CSS configurations
-├── tsconfig.json         # TypeScript configurations
-└── vitest.config.mts     # Vitest configurations
-```
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Make your changes and commit: `git commit -m "Add your feature"`
-4. Push to your fork: `git push origin feature/your-feature`
-5. Open a Pull Request
+> **Legend:**  
+> ✅ = Completed  
+> ⏳ = In progress  
+> ❌ = Not yet implemented  
 
 ---
 
-## 📄 License
+## 🚀 Getting Started
 
-This project is licensed under the MIT License.
+### 1. Clone the Repository
 
----
-
-Built and maintained by [frankiefab](https://github.com/frankiefab100) — Contributions welcome!
-
+```bash
+git clone https://github.com/frankiefab100/quikmemo.git
+cd quikmemo
